@@ -1,4 +1,6 @@
-# **Jenkins Multi-Node Infrastructure on AWS**
+# Jenkins Multi-Node Infrastructure on AWS
+
+Oluwaseyi Michael Falode | Cloud & DevOps Engineering | Toronto, ON
 
 Terraform and Ansible automation that provisions a complete Jenkins distributed build environment on AWS — a master controller and two specialised build agent nodes (Java and Python) — with all software pre-installed and ready to accept workloads.
 
